@@ -12,6 +12,7 @@ Makefile
 
 # Compiled binaries and debug artifacts
 *.exe
+!installer/GlassOS-Setup.exe
 *.dll
 *.pdb
 *.obj
