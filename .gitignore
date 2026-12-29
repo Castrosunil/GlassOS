@@ -1,0 +1,32 @@
+# CMake and Visual Studio
+/build/
+/.vs/
+/out/
+/CMakeFiles/
+/CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.sln
+*.vcxproj
+*.vcxproj.filters
+
+# Compiled binaries and debug artifacts
+*.exe
+*.dll
+*.pdb
+*.obj
+*.lib
+*.ilk
+*.exp
+*.dmp
+
+# User-local settings
+config/user.json
+*.user
+*.suo
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

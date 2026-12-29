@@ -1,0 +1,24 @@
+{
+  "product": "Glass OS",
+  "version": "0.1.0",
+  "theme": {
+    "tint": [0.08, 0.14, 0.22, 0.72],
+    "refraction": 1.25,
+    "edgeThickness": 6.0,
+    "blur": 8.0,
+    "cornerRadius": 18.0,
+    "edgeLight": 0.85
+  },
+  "layout": {
+    "menuBarHeight": 34,
+    "dockWidth": 620,
+    "dockHeight": 76,
+    "dockBottomMargin": 18
+  },
+  "behavior": {
+    "clickThrough": true,
+    "startWithWindows": false,
+    "hideTaskbar": false,
+    "pauseInFullscreen": true
+  }
+}
